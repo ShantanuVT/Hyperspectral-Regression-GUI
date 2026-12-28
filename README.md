@@ -93,7 +93,7 @@ The SVR and PLS workflows use the packages in `requirements.txt`. TensorFlow is 
 Run the following command from the project folder:
 
 ```bash
-python hyperspectral_gui.py
+python Hyperspectral_GUI.py
 ```
 
 ## Input CSV format
