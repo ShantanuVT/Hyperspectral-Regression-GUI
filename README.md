@@ -183,9 +183,9 @@ Do not commit raw research data, confidential project material, institutional do
 
 ## Author
 
-**YOUR NAME**
+**Shantanu Tawale**
 
-Add your GitHub profile or other professional links here if you want them public.
+https://github.com/ShantanuVT
 
 ## License
 
